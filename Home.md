@@ -5,3 +5,5 @@
 04/10：研究PCL、PDAL、CloudCompare、Geomagic Design X、Agisoft PhotoScan，包含現有點雲檢視與簡化工具。
 
 04/11：研究Bentley Pointools V8i、Autodesk ReCap，包含現有點雲檢視與簡化工具。
+
+TODO：關於點雲算圖的初期考察與規劃報告、實驗性的二平均法點雲簡化程式。
