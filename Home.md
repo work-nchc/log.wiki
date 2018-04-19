@@ -16,4 +16,4 @@
 
 04/19：Geomagic Design X測試報告，調查IHPC。
 
-TODO：IHPC研究、Agisoft PhotoScan測試報告、Geomagic Design X測試報告、Bentley Pointools V8i測試報告、關於點雲算圖的初期考察與規劃報告、實驗性的二平均法點雲簡化程式、CloudCompare測試報告、PCL常用工具簡介。
+TODO：IHPC研究、Bentley Pointools V8i測試報告、關於點雲算圖的初期考察與規劃報告、實驗性的二平均法點雲簡化程式、CloudCompare測試報告、PCL常用工具簡介。
