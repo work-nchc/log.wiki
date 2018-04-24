@@ -20,6 +20,6 @@
 
 04/23：小組會議，PCL整理。
 
-04/24：PCL常用工具簡介。
+04/24：PCL常用工具簡介，CloudCompare測試。
 
 TODO：Bentley Pointools V8i測試報告、關於點雲算圖的初期考察與規劃報告、實驗性的二平均法點雲簡化程式、CloudCompare測試報告。
