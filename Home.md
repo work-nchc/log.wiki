@@ -22,4 +22,6 @@
 
 04/24：PCL常用工具簡介，CloudCompare測試。
 
+04/25：Geomagic Design X、Agisoft PhotoScan報告修正，CloudCompare測試報告，月會報告。
+
 TODO：Bentley Pointools V8i測試報告、關於點雲算圖的初期考察與規劃報告、實驗性的二平均法點雲簡化程式、CloudCompare測試報告。
