@@ -26,4 +26,6 @@
 
 04/26：月會，cluster測試，CloudCompare測試報告。
 
+04/27：cluster測試，CloudCompare測試報告。
+
 TODO：Bentley Pointools V8i測試報告、關於點雲算圖的初期考察與規劃報告、實驗性的二平均法點雲簡化程式、CloudCompare測試報告。
