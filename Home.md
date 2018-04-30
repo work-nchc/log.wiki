@@ -28,4 +28,6 @@
 
 04/27：cluster測試，CloudCompare測試報告。
 
+04/30：資訊安全、個人資料保護教育訓練。
+
 TODO：關於點雲算圖的初期考察與規劃報告、實驗性的二平均法點雲簡化程式、Bentley Pointools V8i測試報告。
