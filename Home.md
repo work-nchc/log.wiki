@@ -36,4 +36,4 @@
 
 05/04：關於點雲繪製的初期考察與規劃報告。
 
-TODO：關於點雲繪製的初期考察與規劃報告、實驗性的二平均法點雲簡化程式、Bentley Pointools V8i測試報告。
+TODO：實驗性的二平均法點雲簡化程式、Bentley Pointools V8i測試報告。
