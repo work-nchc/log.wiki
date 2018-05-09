@@ -42,4 +42,4 @@
 
 05/09：cluster測試，Pointools測試，現有古蹟資料整理。
 
-TODO：實驗性的二平均法點雲簡化程式、Bentley Pointools測試報告。
+TODO：實驗性的二平均法點雲簡化程式、Bentley Pointools測試報告、巨大點雲處理方案。
