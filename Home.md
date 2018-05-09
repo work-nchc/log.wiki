@@ -40,4 +40,6 @@
 
 05/08：cluster測試。
 
+05/09：cluster測試，Pointools測試。
+
 TODO：實驗性的二平均法點雲簡化程式、Bentley Pointools測試報告。
