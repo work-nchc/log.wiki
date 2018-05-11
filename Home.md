@@ -44,6 +44,6 @@
 
 05/10：Pointools測試報告，點雲整理。
 
-05/11：部署PCL工具。
+05/11：部署PCL工具，Pointools測試報告。
 
 TODO：實驗性的二平均法點雲簡化程式、Bentley Pointools測試報告、巨大點雲處理方案。
