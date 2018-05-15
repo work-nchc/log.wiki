@@ -48,4 +48,6 @@
 
 05/14：小組會議，Pointools測試報告。
 
-TODO：Pointools測試報告、extend voxel grid、實驗性的二平均法點雲簡化程式。
+05/15：Pointools測試報告，小組會議報告。
+
+TODO：extend voxel grid、實驗性的二平均法點雲簡化程式。
