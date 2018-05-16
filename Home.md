@@ -50,4 +50,6 @@
 
 05/15：Pointools測試報告，小組會議報告。
 
+05/16：小組會議報告。
+
 TODO：extend voxel grid、實驗性的二平均法點雲簡化程式。
