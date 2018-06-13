@@ -92,4 +92,6 @@
 
 06/12：PhotoScan、ContextCapture教育訓練。
 
+06/13：自評報告。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式，技術行程。
