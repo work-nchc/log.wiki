@@ -8,7 +8,7 @@
 
 04/13：調查IHPC，點雲軟體測試規劃。
 
-04/16：研究MLeshLab，整理各點雲工具匯入匯出格式，測試Agisoft PhotoScan。
+04/16：研究MeshLab，整理各點雲工具匯入匯出格式，測試Agisoft PhotoScan。
 
 04/17：測試Geomagic Design X、Agisoft PhotoScan。
 
