@@ -110,4 +110,6 @@
 
 06/26：cluster資料整理，voxel_grid擴張程式，研究hdbscan。
 
+06/27：大型點雲處理測試。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式。
