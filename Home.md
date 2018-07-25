@@ -148,4 +148,6 @@
 
 07/24：參訪CraveFX、NUS IT。
 
+07/25：與NVAITC參訪SUTD、Temasek Polytechnic。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式。
