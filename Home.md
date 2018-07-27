@@ -152,4 +152,6 @@
 
 07/26：參訪NSCC、A*CRC、Omens Studios、Infinite Studios。
 
+07/27：參訪IHPC。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式，VR點雲準備。
