@@ -150,4 +150,6 @@
 
 07/25：與NVAITC參訪SUTD、Temasek Polytechnic。
 
+07/26：參訪NSCC、A*CRC、Omens Studios、Infinite Studios。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式。
