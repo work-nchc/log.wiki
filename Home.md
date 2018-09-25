@@ -236,4 +236,4 @@
 
 09/25：VR點雲準備。
 
-TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式，VR點雲準備，KNN-PCA。
+TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式，VR點雲準備，KNN_PCA。
