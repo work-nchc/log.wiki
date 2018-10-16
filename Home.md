@@ -262,4 +262,6 @@
 
 10/15：小組會議。
 
+10/16：Agisoft PhotoScan立體重建簡介。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式，VR點雲準備，KNN_PCA。
