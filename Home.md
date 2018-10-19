@@ -266,4 +266,6 @@
 
 10/17：Agisoft PhotoScan立體重建簡介，月會。
 
+10/18：ContextCapture立體重建簡介，環境教育。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式，VR點雲準備，KNN_PCA。
