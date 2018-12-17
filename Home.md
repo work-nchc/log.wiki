@@ -344,4 +344,6 @@
 
 12/14：點雲整理，KNN_PCA。
 
+12/17：PCA_HNN。
+
 TODO：voxel_grid擴張程式，二平均法點雲簡化程式，樹冠降雪修正程式，KNN_PCA。
